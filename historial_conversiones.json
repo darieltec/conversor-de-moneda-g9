@@ -1,0 +1,18 @@
+[
+  {
+    "monedaBase": "ARS",
+    "monedaTarget": "USD",
+    "tasaConversion": "0,0007",
+    "cantidadOriginal": "10,00",
+    "cantidadConvertida": "0,0069",
+    "fecha": "2025-12-26 10:10:41"
+  },
+  {
+    "monedaBase": "USD",
+    "monedaTarget": "COP",
+    "tasaConversion": "3738,2288",
+    "cantidadOriginal": "50,00",
+    "cantidadConvertida": "186911,4400",
+    "fecha": "2025-12-26 10:10:51"
+  }
+]
